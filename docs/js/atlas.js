@@ -6,7 +6,7 @@
   const $ = (id) => document.getElementById(id);
   const T0 = 1300, T1 = 1800;
 
-  const { width, height, events } = await fetch("data/events.json?v=d8510344").then((r) => r.json());
+  const { width, height, events } = await fetch("data/events.json").then((r) => r.json());
   const label = (e) => `${e.year}, ${e.place}`;
 
   const mapBtns = events.map((e, i) => {

@@ -11,7 +11,7 @@
   const Y0 = 1000, Y1 = 1822;
   const NS = "http://www.w3.org/2000/svg";
 
-  const data = await fetch("data/spectrum.json?v=a9ab9fc2").then((r) => r.json());
+  const data = await fetch("data/spectrum.json").then((r) => r.json());
   const years = new Map(Object.entries(data.years).map(([y, v]) => [+y, v]));
   const totals = new Map([...years].map(([y, v]) => [y, v.reduce((a, b) => a + b, 0)]));
 
